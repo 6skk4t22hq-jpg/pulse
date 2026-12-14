@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse Counter support</title>
+<meta name="claude:search" content="Support page for the Pulse Counter iPhone app, which counts pulse or breathing rate as you tap. It covers how to take a reading, answers to common questions about saved readings, accuracy and offline use, and how to contact the developer by email.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f8,#0c1218);--card:light-dark(#fff,#141c24);--ink:light-dark(#101b26,#eaf0f5);--muted:light-dark(#5f7080,#94a3b1);--line:light-dark(#e3e8ed,#243039);--red:light-dark(#d4303d,#ff5a67);--soft:light-dark(#fbe3e5,#3a1a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,-apple-system,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.08;margin:14px 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:40px 0 12px}
+p{margin:0 0 12px}
+a{color:var(--red);text-underline-offset:2px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600}
+.brand svg{width:44px;height:44px;flex:none}
+.lead{color:var(--muted);font-size:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#d4303d"/><polyline points="20,52 36,52 41,42 47,64 53,36 59,56 62,52 80,52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Pulse Counter
+  </div>
+  <h1>Support</h1>
+  <p class="lead">Help with counting your pulse and breathing rate, and how to reach us.</p>
+
+  <style>
+  .contact{background:var(--red);color:#fff;border-radius:18px;padding:22px 24px;margin:28px 0 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+  .contact p{margin:0}
+  .contact b{display:block;font-size:19px}
+  .contact a{color:#fff;font-weight:600;font-size:18px;word-break:break-all}
+  </style>
+  <section class="contact">
+    <p><b>Need help or found a problem?</b>We usually reply within two business days.</p>
+    <a href="mailto:apps@preovolos.com?subject=Pulse%20Counter%20support">apps@preovolos.com</a>
+  </section>
+  <p style="color:var(--muted);font-size:14px;margin-top:10px">Please include your iPhone model and iOS version, and what you were doing when the problem happened.</p>
+
+  <style>
+  ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  ol.steps li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 60px;position:relative}
+  ol.steps li::before{content:counter(list-item);position:absolute;left:16px;top:13px;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--red);font-weight:700;display:grid;place-items:center}
+  ol.steps b{display:block}
+  </style>
+  <h2>How to take a reading</h2>
+  <ol class="steps">
+    <li><b>Find your pulse.</b>Place two fingers (not your thumb) on the inside of your wrist below the thumb, or on the side of your neck. For breathing, sit still and breathe normally.</li>
+    <li><b>Pick Pulse or Breathing, then a duration.</b>15, 30 or 60 seconds for pulse; 30 or 60 seconds for breathing. Longer counts are more precise.</li>
+    <li><b>Press GO and tap with each beat.</b>Tap anywhere on the red circle every time you feel a beat, or each time you breathe in. The app keeps time, so you can concentrate on feeling your pulse instead of watching a stopwatch.</li>
+    <li><b>Read your result.</b>When time is up, the app converts your count to a rate per minute and saves it.</li>
+  </ol>
+
+  <style>
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 10px;padding:0 16px}
+  summary{cursor:pointer;font-weight:600;min-height:52px;display:flex;align-items:center}
+  summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:6px}
+  details p{margin:0 0 14px}
+  </style>
+  <h2>Common questions</h2>
+  <details><summary>Where are my readings saved?</summary><p>Only on your iPhone, inside the app. They are never uploaded. The app keeps up to 10 pulse readings and 10 breathing readings.</p></details>
+  <details><summary>The app says my records are full</summary><p>Tap the × next to an older reading to remove it, then tap Save reading. You can also use Clear all.</p></details>
+  <details><summary>How do I delete my readings?</summary><p>Tap × next to a reading, or tap Clear all and then tap again to confirm. Deleting the app also deletes all readings.</p></details>
+  <details><summary>Can I stop a count partway through?</summary><p>Yes. Tap Stop and reset below the circle. Nothing is saved.</p></details>
+  <details><summary>My result seems wrong</summary><p>The result is only as accurate as your taps. Rest for a few minutes first, make sure you can feel each beat clearly, and try a 60-second count. If you miss or double-tap a beat in a 15-second count, the result is off by 4 beats per minute.</p></details>
+  <details><summary>Does it need an internet connection?</summary><p>No. Pulse Counter works fully offline.</p></details>
+  <details><summary>Does it use the camera or Apple Health?</summary><p>No. It does not use the camera, sensors or HealthKit. It only counts your taps.</p></details>
+  <details><summary>Is this a medical device?</summary><p>No. Pulse Counter is for general information only and is not for diagnosis or treatment. Talk to a doctor about any heart or breathing concerns. In an emergency, call your local emergency number (911 in the US).</p></details>
+
+  <h2>Privacy</h2>
+  <p>Pulse Counter collects no personal data. Read the full <a href="https://claude.ai/artifact/W2JBmxySQ9LBBQMW5nBLi8">privacy policy</a>.</p>
+
+  <p style="margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px">© 2026 Chris Preovolos</p>
+</main>
+</body>
+</html>
